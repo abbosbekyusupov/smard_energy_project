@@ -1,8 +1,10 @@
 # German electricity prices and battery storage analysis
 
-**Question:** Is there enough daily price swing in the German day-ahead electricity market to make a battery pay, will it last, and which duration (1, 2 or 4 hours) captures it?
+#### Question: 
+Is there enough daily price swing in the German day-ahead electricity market to make a battery pay, will it last, and which duration (1, 2 or 4 hours) captures it?
 
-**Short answer:** In my model, yes. The daily price swing is large and it grew a lot over the ten years. A 4-hour battery earns about three times what a 1-hour battery earns, but each extra hour of storage adds less than the one before. The margin was much higher in 2021–2022 (an energy crisis), but it stayed well above the old level in 2023–2025. These are gross, upper-bound figures, so a real battery might earn less.
+#### Short answer: 
+In my model, yes. The daily price swing is large and it grew a lot over the ten years. A 4-hour battery earns about three times what a 1-hour battery earns, but each extra hour of storage adds less than the one before. The margin was much higher in 2021–2022 (an energy crisis), but it stayed well above the old level in 2023–2025. These are gross, upper-bound figures, so a real battery might earn less.
 
 ## Key findings
 

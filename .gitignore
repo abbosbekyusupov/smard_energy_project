@@ -1,1 +1,4 @@
-/.vscodedata/
+data/
+External trade - Exports (million euros).csv
+External trade - Imports (million euros).csv
+.DS_Store
